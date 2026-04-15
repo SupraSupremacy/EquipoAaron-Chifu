@@ -1,0 +1,7 @@
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\bin\Debug\EjemploEquipo10.exe.config
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\bin\Debug\EjemploEquipo10.exe
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\bin\Debug\EjemploEquipo10.pdb
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\obj\Debug\EjemploEquipo10.csproj.AssemblyReference.cache
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\obj\Debug\EjemploEquipo10.csproj.CoreCompileInputs.cache
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\obj\Debug\EjemploEquipo10.exe
+C:\Users\VirusZ\Desktop\3er Año\Tecno A\EtapaDeInformarse\EjemplosDeEquipos\EjemploEquipo10\EjemploEquipo10\obj\Debug\EjemploEquipo10.pdb

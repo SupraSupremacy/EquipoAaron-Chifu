@@ -11,6 +11,7 @@ namespace EjemploEquipo10
         static void Main(string[] args)
         {
             Console.WriteLine("Jelou güorld!");
+            Console.WriteLine("Gudbai güorld!");
         }
     }
 }
